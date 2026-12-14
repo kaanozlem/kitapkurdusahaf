@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitap Kurdu Sahaf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="ust">
+  <div class="sar">
+    <p class="marka">Kitap Kurdu Sahaf</p>
+    <h1>4.000'den fazla kitap. Hangisi nerede, önceden gör.</h1>
+    <p class="giris">Dükkânımız dar ve uzun, Gülay Hanım her kitabın yerini bilir. Sen de burada ara, durumuna ve fiyatına bak, sonra gel.</p>
+    <div class="arama">
+      <label for="ara">Kitap ya da yazar adı</label>
+      <input id="ara" type="search" placeholder="Örn. Sefiller, Yaşar Kemal" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main class="sar">
+  <div class="araclar">
+    <div class="kategoriler" id="kategoriler" role="group" aria-label="Kategoriler"></div>
+    <div class="secimler">
+      <label>Durum
+        <select id="durum">
+          <option value="">Hepsi</option>
+          <option value="3">İyi</option>
+          <option value="2">Orta</option>
+          <option value="1">Yıpranmış</option>
+        </select>
+      </label>
+      <label>Sırala
+        <select id="sirala">
+          <option value="">Önerilen</option>
+          <option value="ucuz">Fiyat: önce ucuz</option>
+          <option value="pahali">Fiyat: önce pahalı</option>
+          <option value="ad">Ada göre (A-Z)</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <p class="sayac" id="sayac" aria-live="polite"></p>
+  <section class="raf" id="raf"></section>
+  <div class="bos" id="bos" hidden>
+    <h2>Bu aramada kitap çıkmadı</h2>
+    <p>Yazımı kontrol et ya da filtreleri temizle. Stokta yoksa dükkâna uğra, Gülay Hanım not alır.</p>
+    <button id="temizle" type="button">Filtreleri temizle</button>
+  </div>
+  <button class="daha" id="daha" type="button" hidden>Daha fazla göster</button>
+</main>
+
+<footer class="alt">
+  <div class="sar">
+    <div><h2>Dükkân</h2><p>Sahaflar Sokağı No: 12, Bursa</p></div>
+    <div><h2>Saatler</h2><p>Pzt-Cts 10.00-19.00<br>Pazar kapalı</p></div>
+    <div><h2>Not</h2><p>Okul projesi. Kitaplar ve fiyatlar örnektir.</p></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
