@@ -1,0 +1,26 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  background: #f3f6f4;
+  color: #1d2b24;
+  overflow-wrap: break-word;
+}
+
+.ust-bant, .alt-bilgi { background: #1f4d3a; color: #fff; padding: 16px 24px; }
+.ust-bant { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.ust-bant nav { display: flex; flex-wrap: wrap; gap: 16px; }
+.ust-bant a { color: #fff; }
+
+.kahraman { padding: 48px 24px; background: #dce9e1; text-align: center; }
+
+.kartlar { display: flex; flex-wrap: wrap; gap: 16px; padding: 24px; }
+.kart { flex: 1 1 220px; background: #fff; border: 1px solid #c5d5cb; border-radius: 6px; padding: 16px; }
+.kart h2 { font-size: 1.2rem; }
+.fiyat { font-weight: bold; }
+
+.orta { display: flex; flex-wrap: wrap; gap: 24px; padding: 24px; }
+.icerik { flex: 3 1 320px; }
+.yan-sutun { flex: 1 1 200px; }
+.yan-sutun ul { list-style-position: inside; }
